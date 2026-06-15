@@ -1,0 +1,11 @@
+{
+  "version": "0.0.1",
+  "configurations": [
+    {
+      "name": "army-commander",
+      "runtimeExecutable": "npm",
+      "runtimeArgs": ["--prefix", "commander-site", "run", "dev"],
+      "port": 3000
+    }
+  ]
+}
